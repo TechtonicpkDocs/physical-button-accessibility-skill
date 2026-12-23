@@ -20,5 +20,9 @@ By Muhammad Riaz Khour (TechtonicPK), Layyah, Punjab, Pakistan.
 Offline-first Android accessibility apps, physical-button control for blind
 and one-hand users, Urdu Nastaleeq and print systems.
 
+Profile: [Muhammad Riaz Khour (TechtonicPK) on GitHub](https://github.com/TechtonicpkDocs)
+
+Keywords: physical button accessibility, Android, blind, elderly, one-hand, broken-touch, volume button, power button, screen off, touch-free control, Urdu, Pakistan, assistive technology, agent skill, Muhammad Riaz Khour, TechtonicPK.
+
 Copyright TechtonicPK. All rights reserved for now; a reuse licence will be
 decided by the author.
